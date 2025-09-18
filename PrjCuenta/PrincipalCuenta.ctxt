@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=PrincipalCuenta
+comment0.text=\r\n\ Clase\ principal\ que\ gestiona\ un\ men\u00FA\ interactivo\r\n\ para\ administrar\ m\u00FAltiples\ cuentas\ bancarias.\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment1.text=\r\n\ M\u00E9todo\ principal\ que\ ejecuta\ el\ programa.\r\n\ Permite\ crear,\ seleccionar,\ consultar\ y\ eliminar\ cuentas.\r\n
+numComments=2
